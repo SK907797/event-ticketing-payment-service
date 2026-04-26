@@ -1,0 +1,22 @@
+meta {
+  name: Charge Payment
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:5003/v1/payments/charge
+  body: json
+}
+
+headers {
+  Content-Type: application/json
+  Idempotency-Key: 12345
+}
+
+body {
+  {
+    "order_id": "ORD101",
+    "amount": 500
+  }
+}

@@ -1,0 +1,21 @@
+meta {
+  name: Refund Payment
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:5003/v1/payments/refund
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "payment_id": "99ac52cb-1ec4-4f10-ac72-3927413e5b78"
+  }
+}
